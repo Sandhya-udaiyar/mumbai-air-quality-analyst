@@ -1,13 +1,13 @@
-# Mumbai Air Quality Report (2026-12-04)
+# Mumbai Air Quality Report (2026-12-05)
 
-*Note: Readings from 2026-12-05 to 2026-12-08 are forecast values, not actual recorded data.*
+*Note: Readings from 2026-12-06 to 2026-12-09 are forecasted estimates, not actual recorded values.*
 
 **1) Most Polluted Day**
-* **2026-11-30** recorded the highest pollution levels (PM2.5: 96.8 µg/m³, PM10: 99.0 µg/m³).
+* **2026-11-30** was the most polluted day, reaching peak levels of **96.8 µg/m³ for PM2.5** and **99.0 µg/m³ for PM10**.
 
 **2) Trend**
-Actual data shows a sharp rise peaking on Nov 30–Dec 1, followed by a steady drop through Dec 4. The forecast indicates stable, lower levels from Dec 5 to Dec 8 with minor fluctuations (PM2.5 ranging between 47.4 and 54.7 µg/m³).
+* Actual readings show a sharp spike on Nov 30–Dec 1 followed by a downward trend through today (Dec 5). The forecast indicates pollution levels will fluctuate upward again starting Dec 8.
 
 **3) Recommendation**
-Sensitive groups should minimize outdoor activities on days when PM2.5 levels approach or exceed 90 µg/m³.
-Continue to check daily readings, as levels are projected to remain in the moderate 47–60 µg/m³ range over the coming days.
+* Limit prolonged outdoor exposure during high-reading periods (like Nov 30–Dec 1) and prepare for higher forecasted levels toward Dec 8–9.
+* Schedule essential outdoor activities during cleaner periods, such as today (Dec 5) or forecasted lower-concentration days like Dec 7.
